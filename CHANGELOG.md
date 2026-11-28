@@ -4,6 +4,10 @@ All notable changes to this repository are documented here.
 
 ## [Unreleased]
 
+### Changed
+
+- Licence switched from MIT to Apache-2.0 (CR-046).
+
 ## [0.1.0] - 2026-11-16
 
 ### Profile and community files

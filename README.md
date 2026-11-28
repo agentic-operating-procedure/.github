@@ -9,7 +9,7 @@ Organisation-wide assets for `agentic-operating-procedure`. This repository hold
 | Landing wave | 1 |
 | Version | 0.1.0 |
 | Status | Stable |
-| Licence | MIT |
+| Licence | Apache-2.0 |
 
 ## What this repository owns
 
@@ -32,7 +32,7 @@ Organisation-wide assets for `agentic-operating-procedure`. This repository hold
   CONTRIBUTING.md                  # contribution guide, with the review and merge doctrine
   CODEOWNERS                       # ownership declaration
   SECURITY.md                      # vulnerability reporting policy
-  LICENSE                          # MIT
+  LICENSE                          # Apache-2.0
   PULL_REQUEST_TEMPLATE.md         # inherited by every repository in the estate
   .github/
     ISSUE_TEMPLATE/                # inherited by every repository in the estate
@@ -69,4 +69,4 @@ Read `CONTRIBUTING.md` in this repository first. It states the review and merge 
 
 ## Licence
 
-MIT. See `LICENSE`.
+Apache-2.0. See `LICENSE`.
