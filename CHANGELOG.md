@@ -4,6 +4,10 @@ All notable changes to this repository are documented here.
 
 ## [Unreleased]
 
+### Fixed
+
+- The label-drift workflow starts again: the metadata permissions scope that failed workflow validation is removed (startup failures since 2026-11-03).
+
 ### Changed
 
 - Licence switched from MIT to Apache-2.0 (CR-046).
