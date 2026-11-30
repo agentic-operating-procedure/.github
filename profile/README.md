@@ -1,11 +1,11 @@
 # Agentic Operating Procedure
 
-Agentic Operating Procedure is an engineering and operational blueprint for specifying, governing and assuring operational execution by agents that interpret context and act. 
+Agentic Operating Procedure is an operational blueprint to specify, govern and assure operational execution by agents that interpret context and act.
 The concept of an agent here is compatible with Russell and Norvig (1995) definition, as “anything that can be viewed as perceiving its environment through sensors and acting upon that environment through effectors.”.
 
-AOP establishes the intent, decision rights, execution constraints and assurance obligations under which an agent may work, and the evidence that shows the work was done correctly.
+Unlike Standing Operating Procedures (SOP), which are for humans, that are step‑by‑step instructions that explain how to perform a specific recurring task consistently, safely, and in compliance with organizational or regulatory standards. AOP establishes the intent, decision rights, execution constraints and assurance obligations under which an agent may work, and the evidence that shows the work was done correctly.
 
-The purpose is not to automate a documented procedure, like the classic standard operating procedure (SOP) for agents through agent skill adaptation. It is to make delegated operational execution inspectable: to state, before execution, who may decide what, under which constraints, and with what proof of outcome.
+The purpose is not to simply automate (by transfering to an AI Agent) a documented procedure (SOP), like the classic standard operating procedure (SOP) for agents through agent skill adaptation. It is to make delegated operational execution, trustworthy, reliable and inspectable: to state, before execution, who may decide what, under which constraints, and with what proof of outcome.
 
 [Read the founding paper](https://github.com/agentic-operating-procedure/aop-foundations/blob/main/docs/aop-founding-paper-concept-scope.md) | [Explore the GitHub organisation](https://github.com/agentic-operating-procedure)
 
